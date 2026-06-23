@@ -428,6 +428,9 @@ export const typescriptRules = {
 	'@typescript-eslint/no-unnecessary-type-constraint': 'error',
 	'@typescript-eslint/no-unnecessary-type-conversion': 'error',
 
+	'unicorn/no-useless-template-literals': 'off',
+	'@typescript-eslint/no-unnecessary-template-expression': 'error',
+
 	// TODO: Enable at some point. Currently disabled because it's marked as unstable.
 	// https://typescript-eslint.io/rules/no-unnecessary-type-parameters/
 	// '@typescript-eslint/no-unnecessary-type-parameters': 'error',
